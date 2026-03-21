@@ -2,9 +2,9 @@ import logo from "../../../assets/logo.png";
 
 const ProFastLogo = () => {
   return (
-    <div>
-      <img src={logo} alt="Pro Fast Logo" />
-      <p className="text-3xl font-bold">Profast</p>
+    <div className="flex items-end">
+      <img className="mb-2" src={logo} alt="Pro Fast Logo" />
+      <p className="-ml-2 text-3xl font-extrabold">Profast</p>
     </div>
   );
 };
