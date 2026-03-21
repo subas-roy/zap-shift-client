@@ -6,8 +6,6 @@ export const router = createBrowserRouter([
   {
     // no path on this parent route, just the component
     Component: RootLayout,
-    children: [
-      { index: true, Component: Home }
-    ]
+    children: [{ index: true, Component: Home }],
   },
 ]);
